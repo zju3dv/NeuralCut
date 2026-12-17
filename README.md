@@ -9,16 +9,16 @@
 <p align="center"><b>ICLR 2027</b></p>
 
 <p align="center">
-  <a href="https://openreview.net/profile?id=~Yuanhang_Lei1">Yuanhang Lei</a><sup>*</sup>,
-  <a href="https://openreview.net/profile?id=~Zixuan_Wang70">Zixuan Wang</a><sup>*</sup>,
-  <a href="https://openreview.net/profile?id=~BaoFei_Liu1">BaoFei Liu</a><sup>*</sup>,
-  <a href="https://openreview.net/profile?id=~Minghao_Feng1">Minghao Feng</a>,
-  <a href="https://openreview.net/profile?id=~Caoliwen_Wang1">Caoliwen Wang</a>,<br>
-  <a href="https://openreview.net/profile?id=~Peter_Yichen_Chen1">Peter Yichen Chen</a>,
-  <a href="https://openreview.net/profile?id=~Siyuan_Huang2">Siyuan Huang</a>,
-  <a href="https://openreview.net/profile?id=~Ruizhen_Hu1">Ruizhen Hu</a>,
-  <a href="https://openreview.net/profile?id=~Hujun_Bao1">Hujun Bao</a>,
-  <a href="https://openreview.net/profile?id=~Zhaopeng_Cui1">Zhaopeng Cui</a><sup>†</sup><br>
+  <a href="https://github.com/huahuo359">Yuanhang Lei</a><sup>*</sup>,
+  <a href="https://github.com/wzxtsl">Zixuan Wang</a><sup>*</sup>,
+  <a href="https://github.com/LaBaFan">BaoFei Liu</a><sup>*</sup>,
+  <a href="https://github.com/fightingff">Minghao Feng</a>,
+  <a href="https://wclw1021.github.io/">Caoliwen Wang</a>,<br>
+  <a href="https://peterchencyc.com/">Peter Yichen Chen</a>,
+  <a href="https://siyuanhuang.com/">Siyuan Huang</a>,
+  <a href="https://csse.szu.edu.cn/staff/ruizhenhu/">Ruizhen Hu</a>,
+  <a href="https://person.zju.edu.cn/en/0093140">Hujun Bao</a>,
+  <a href="https://zhpcui.github.io/">Zhaopeng Cui</a><sup>†</sup><br>
   <sub>* Equal contribution &nbsp; · &nbsp; † Corresponding author</sub>
 </p>
 
