@@ -39,8 +39,8 @@
 
 ## 📰 News
 
-- The NeuralCut paper is now available on [arXiv](https://arxiv.org/abs/2612.34570) ([PDF](https://arxiv.org/pdf/2612.34570)).
-- NeuralCut has been accepted to **ICLR 2027**! 🎉
+- **[2026-12-21]** The NeuralCut paper is now available on [arXiv](https://arxiv.org/abs/2612.34570) ([PDF](https://arxiv.org/pdf/2612.34570)).
+- **[2026-12-17]** NeuralCut has been accepted to **ICLR 2027**! 🎉
 
 ## ✨ Overview
 
