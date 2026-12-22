@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="http://zju3dv.github.io/NeuralCut">
+  <a href="https://zju3dv.github.io/NeuralCut/">
     <img src="assets/readme/neuralcut-logo.png" alt="NeuralCut" width="360">
   </a>
 </p>
@@ -23,7 +23,8 @@
 </p>
 
 <p align="center">
-  <a href="http://zju3dv.github.io/NeuralCut"><img src="https://img.shields.io/badge/Project_Page-NeuralCut-2563EB?style=flat-square" alt="Project page"></a>
+  <a href="https://zju3dv.github.io/NeuralCut/"><img src="https://img.shields.io/badge/Project_Page-NeuralCut-2563EB?style=flat-square" alt="Project page"></a>
+  <a href="https://arxiv.org/abs/2612.34570"><img src="https://img.shields.io/badge/arXiv-2612.34570-B31B1B?style=flat-square" alt="arXiv:2612.34570"></a>
   <a href="https://openreview.net/forum?id=45wFFQOeSK"><img src="https://img.shields.io/badge/OpenReview-ICLR_2027-8C5A2B?style=flat-square" alt="OpenReview"></a>
   <a href="https://github.com/huahuo359/open_access_assets/blob/main/NeuralCut/videos/video_fruit_cut2.mp4"><img src="https://img.shields.io/badge/Video-35s_Demo-7355D8?style=flat-square" alt="Watch the 35-second demo"></a>
 </p>
@@ -38,6 +39,7 @@
 
 ## 📰 News
 
+- The NeuralCut paper is now available on [arXiv](https://arxiv.org/abs/2612.34570) ([PDF](https://arxiv.org/pdf/2612.34570)).
 - NeuralCut has been accepted to **ICLR 2027**! 🎉
 
 ## ✨ Overview
@@ -70,12 +72,15 @@ A partial cut lets the two sides move apart while the material stays connected a
 
 ```bibtex
 @inproceedings{lei2027neuralcut,
-  title     = {{NeuralCut}: Data-Free Learning of Neural Reduced-Order Cut Simulation},
-  author    = {Lei, Yuanhang and Wang, Zixuan and Liu, BaoFei and Feng, Minghao and
-               Wang, Caoliwen and Chen, Peter Yichen and Huang, Siyuan and
-               Hu, Ruizhen and Bao, Hujun and Cui, Zhaopeng},
-  booktitle = {International Conference on Learning Representations},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=45wFFQOeSK}
+  title         = {{NeuralCut}: Data-Free Learning of Neural Reduced-Order Cut Simulation},
+  author        = {Lei, Yuanhang and Wang, Zixuan and Liu, BaoFei and Feng, Minghao and
+                   Wang, Caoliwen and Chen, Peter Yichen and Huang, Siyuan and
+                   Hu, Ruizhen and Bao, Hujun and Cui, Zhaopeng},
+  booktitle     = {International Conference on Learning Representations},
+  year          = {2027},
+  eprint        = {2612.34570},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.GR},
+  url           = {https://openreview.net/forum?id=45wFFQOeSK}
 }
 ```
